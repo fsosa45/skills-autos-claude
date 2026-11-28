@@ -1,0 +1,19 @@
+{
+  "_nota": "Formatos de ejemplo. canal: reel | carrusel | historia | youtube | short | anuncio. activo: true marca los que se usan hoy (★).",
+  "fuente": "Plantilla del kit · adaptar al negocio",
+  "activos": "",
+  "items": [
+    {"id": "reel-hablado", "canal": "reel", "activo": true, "nombre": "Reel hablado a cámara", "trabajo": "Confianza y autoridad"},
+    {"id": "reel-recorrido", "canal": "reel", "activo": true, "nombre": "Recorrido del producto con voz en off", "trabajo": "Mostrar y vender"},
+    {"id": "reel-tendencia", "canal": "reel", "nombre": "Tendencia o audio del momento adaptado al rubro", "trabajo": "Alcance"},
+    {"id": "reel-cliente", "canal": "reel", "nombre": "Cliente o entrega real", "trabajo": "Prueba social"},
+    {"id": "car-educativo", "canal": "carrusel", "activo": true, "nombre": "Carrusel educativo (lista o pasos)", "trabajo": "Guardados y autoridad"},
+    {"id": "car-comparativo", "canal": "carrusel", "nombre": "Carrusel comparativo (A vs B)", "trabajo": "Decisión de compra"},
+    {"id": "hist-encuesta", "canal": "historia", "nombre": "Historia con encuesta o pregunta", "trabajo": "Conversación"},
+    {"id": "hist-detras", "canal": "historia", "nombre": "Historia detrás de escena", "trabajo": "Cercanía"},
+    {"id": "yt-tutorial", "canal": "youtube", "nombre": "Video largo tutorial o guía", "trabajo": "Búsqueda y autoridad"},
+    {"id": "yt-review", "canal": "youtube", "nombre": "Video largo de reseña o recorrido", "trabajo": "Nutrición y venta"},
+    {"id": "ad-video", "canal": "anuncio", "nombre": "Anuncio en video (hook + producto + llamado)", "trabajo": "Conversaciones"},
+    {"id": "ad-placa", "canal": "anuncio", "nombre": "Anuncio en imagen o carrusel", "trabajo": "Conversaciones"}
+  ]
+}

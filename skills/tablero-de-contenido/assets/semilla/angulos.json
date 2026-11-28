@@ -1,0 +1,18 @@
+{
+  "_nota": "Ángulos de ejemplo. Al instalar, Claude los adapta al negocio con la ficha (config/contexto). id = letra de la familia + número. funcion: Atracción (llega a más gente) o Conversión (filtra al que compra).",
+  "fuente": "Plantilla del kit · adaptar al negocio",
+  "items": [
+    {"id": "P1", "familia": "Problema", "funcion": "Atracción", "estado": "sin testear", "nombre": "El error que comete la mayoría al elegir [producto]"},
+    {"id": "P2", "familia": "Problema", "funcion": "Atracción", "estado": "sin testear", "nombre": "Lo que nadie te cuenta antes de comprar [producto]"},
+    {"id": "D1", "familia": "Deseo", "funcion": "Atracción", "estado": "sin testear", "nombre": "Cómo se ve tu vida con [resultado]"},
+    {"id": "D2", "familia": "Deseo", "funcion": "Atracción", "estado": "sin testear", "nombre": "El [producto] ideal para [tipo de cliente]"},
+    {"id": "E1", "familia": "Educativo", "funcion": "Atracción", "estado": "sin testear", "nombre": "3 cosas para revisar antes de [decisión]"},
+    {"id": "E2", "familia": "Educativo", "funcion": "Atracción", "estado": "sin testear", "nombre": "Mito o verdad sobre [tema del rubro]"},
+    {"id": "B1", "familia": "Detrás de escena", "funcion": "Atracción", "estado": "sin testear", "nombre": "Un día en [el negocio]"},
+    {"id": "B2", "familia": "Detrás de escena", "funcion": "Conversión", "estado": "sin testear", "nombre": "Cómo preparamos [producto o servicio] antes de entregarlo"},
+    {"id": "O1", "familia": "Objeción", "funcion": "Conversión", "estado": "sin testear", "nombre": "«Es caro»: lo que de verdad pagás"},
+    {"id": "O2", "familia": "Objeción", "funcion": "Conversión", "estado": "sin testear", "nombre": "«Lo tengo que pensar»: qué conviene mirar"},
+    {"id": "C1", "familia": "Prueba", "funcion": "Conversión", "estado": "sin testear", "nombre": "Un cliente real y lo que cambió"},
+    {"id": "C2", "familia": "Prueba", "funcion": "Conversión", "estado": "sin testear", "nombre": "Producto o unidad concreta con sus datos (precio, condiciones, entrega)"}
+  ]
+}
